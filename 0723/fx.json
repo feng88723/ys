@@ -1749,6 +1749,21 @@
 			}
 		},
 		{
+      "key": "HonHon",
+      "name": "🐟┆红红┆短剧",
+      "type": 3,
+      	"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/moyu/1129fish.jar",
+      "api": "csp_HonHon",
+      "searchable": 1,
+      "quickSearch": 1,
+      "genre": "shortdrama",
+      "filterable": 1,
+      "ext": {
+        "host": "https://honhon.wya6.com",
+        "quality": "1080p"
+      }
+    },
+		{
 			"key": "gying",
 			"name": "🐟观影 4K",
 			"type": 3,

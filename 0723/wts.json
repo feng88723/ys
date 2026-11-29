@@ -41,6 +41,21 @@
 			"homePage": "https://1061077908-glitch.github.io/LaoGong.io/玩偶盘搜优化版53.0.html"
 		},
 		{
+      "key": "HonHon",
+      "name": "🐟┆红红┆短剧",
+      "type": 3,
+      	"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/moyu/1129fish.jar",
+      "api": "csp_HonHon",
+      "searchable": 1,
+      "quickSearch": 1,
+      "genre": "shortdrama",
+      "filterable": 1,
+      "ext": {
+        "host": "https://honhon.wya6.com",
+        "quality": "1080p"
+      }
+    },
+		{
 			"key": "🍅kxxy",
 			"name": "🍅kxxy",
 			"type": 3,
@@ -8441,6 +8456,26 @@
 			"timeout": 20
 		},
 		{
+			"name": "📡咪咕直播",
+			"type": 0,
+			"url": "http://8.136.45.254:3000/"
+		},
+		{
+			"name": "📡咪咕直播2",
+			"type": 0,
+			"url": "http://59.110.42.158:3000/"
+		},
+		{
+			"name": "📡咪咕直播3",
+			"type": 0,
+			"url": "http://8.136.45.254:3000/"
+		},
+		{
+			"name": "📡央央视频",
+			"type": 0,
+			"url": "http://220.179.180.205:4000"
+		},
+		{
 			"name": "央視頻",
 			"url": "https://capi.yangshipin.cn/api/oms/pc/navigation/home_top_nav",
 			"api": "./live/yangshipin.py",
@@ -8457,10 +8492,16 @@
 			"timeout": 30
 		},
 		{
-			"name": "🐬CCTV电脑",
+			"name": "🐬局域网CCTV电脑",
 			"type": 0,
 			"ua": "okhttp",
 			"url": "http://192.168.31.16:8767/all.m3u"
+		},
+		{
+			"name": "🐬局域网16",
+			"type": 0,
+			"url": "http://192.168.31.16:3000",
+			"playerType": 2
 		},
 		{
 			"name": "🐬ysplivetg",
