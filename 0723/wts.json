@@ -41,20 +41,33 @@
 			"homePage": "https://1061077908-glitch.github.io/LaoGong.io/玩偶盘搜优化版53.0.html"
 		},
 		{
-      "key": "HonHon",
-      "name": "🐟┆红红┆短剧",
-      "type": 3,
-      	"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/moyu/1129fish.jar",
-      "api": "csp_HonHon",
-      "searchable": 1,
-      "quickSearch": 1,
-      "genre": "shortdrama",
-      "filterable": 1,
-      "ext": {
-        "host": "https://honhon.wya6.com",
-        "quality": "1080p"
-      }
-    },
+			"key": "果果短剧",
+			"name": "🦖|果果 • 短剧",
+			"type": 3,
+			"jar": "./jars/新XBPQ.jar",
+			"api": "csp_XBPQ",
+			"ext": {
+				"请求头": "User-Agent$MOBILE_UA",
+				"编码": "UTF-8",
+				"分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
+				"分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
+			}
+		},
+		{
+			"key": "HonHon",
+			"name": "🐟┆红红┆短剧",
+			"type": 3,
+			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/moyu/1129fish.jar",
+			"api": "csp_HonHon",
+			"searchable": 1,
+			"quickSearch": 1,
+			"genre": "shortdrama",
+			"filterable": 1,
+			"ext": {
+				"host": "https://honhon.wya6.com",
+				"quality": "1080p"
+			}
+		},
 		{
 			"key": "🍅kxxy",
 			"name": "🍅kxxy",
@@ -963,19 +976,6 @@
 			"quickSearch": 0,
 			"filterable": 0,
 			"timeout": 60
-		},
-		{
-			"key": "果果短剧",
-			"name": "🦖|果果 • 短剧",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"请求头": "User-Agent$MOBILE_UA",
-				"编码": "UTF-8",
-				"分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
-				"分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
-			}
 		},
 		{
 			"key": "🌶汽水音乐[音]",
@@ -8475,6 +8475,7 @@
 			"type": 0,
 			"url": "http://220.179.180.205:4000"
 		},
+		
 		{
 			"name": "央視頻",
 			"url": "https://capi.yangshipin.cn/api/oms/pc/navigation/home_top_nav",
@@ -8890,38 +8891,6 @@
 			]
 		},
 		{
-			"name": "弹幕",
-			"key": "弹幕豆瓣",
-			"type": 3,
-			"api": "csp_SecureDanmu",
-			"searchable": 1,
-			"jar": "https://ghfast.top/https://raw.githubusercontent.com/goodcommunication/mydm/main/danmu-spider-native.jar",
-			"ext": {
-				"apiUrls":[
-					"https://danmu.iyo.us.ci/theft-dastardly-prognosis-hula-agenda2-dropkick|公益源",
-					"https://logo.saodu.work:8888/87654321|公益源1",
-					"https://dm.ljiaovm.com/luosen|公益源2"
-				],
-				"titleMappingsUrl": "https://ghfast.top/https://raw.githubusercontent.com/goodcommunication/mydm/main/yins.json",
-				"filter": "./lib/douban.json"
-			}
-		},
-		{
-			"key": "弹幕",
-			"name": "弹幕(测试)",
-			"type": 3,
-			"api": "csp_SecureDanmu",
-			"index": 1,
-			"ext": {
-				"apiUrls":[
-					"https://danmu.iyo.us.ci/theft-dastardly-prognosis-hula-agenda2-dropkick|公益源",
-					"https://logo.saodu.work:8888/87654321|公益源1",
-					"https://dm.626258.xyz/87654321|公益源2"
-				],
-				"titleMappingsUrl": "https://ghfast.top/https://raw.githubusercontent.com/goodcommunication/mydm/main/yins.json"
-			}
-		},
-		{
 			"name": "DNSWatch",
 			"url": "https://resolver2.dns.watch/dns-query",
 			"ips":[
@@ -9322,5 +9291,168 @@
 		"mgtv",
 		"wasu"
 	],
-	"disabled_wallpaper": "http://www.kf666888.cn/api/tvbox/img"
+	"parses":[],
+	"flags":[],
+	"ijk":[
+		{
+			"group": "软解码",
+			"options":[
+				{
+					"category": 4,
+					"name": "opensles",
+					"value": "0"
+				},
+				{
+					"category": 4,
+					"name": "overlay-format",
+					"value": "842225234"
+				},
+				{
+					"category": 4,
+					"name": "framedrop",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "soundtouch",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "start-on-prepared",
+					"value": "1"
+				},
+				{
+					"category": 1,
+					"name": "http-detect-range-support",
+					"value": "0"
+				},
+				{
+					"category": 1,
+					"name": "fflags",
+					"value": "fastseek"
+				},
+				{
+					"category": 2,
+					"name": "skip_loop_filter",
+					"value": "48"
+				},
+				{
+					"category": 4,
+					"name": "reconnect",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "enable-accurate-seek",
+					"value": "0"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec",
+					"value": "0"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec-auto-rotate",
+					"value": "0"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec-handle-resolution-change",
+					"value": "0"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec-hevc",
+					"value": "0"
+				},
+				{
+					"category": 1,
+					"name": "dns_cache_timeout",
+					"value": "600000000"
+				}
+			]
+		},
+		{
+			"group": "硬解码",
+			"options":[
+				{
+					"category": 4,
+					"name": "opensles",
+					"value": "0"
+				},
+				{
+					"category": 4,
+					"name": "overlay-format",
+					"value": "842225234"
+				},
+				{
+					"category": 4,
+					"name": "framedrop",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "soundtouch",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "start-on-prepared",
+					"value": "1"
+				},
+				{
+					"category": 1,
+					"name": "http-detect-range-support",
+					"value": "0"
+				},
+				{
+					"category": 1,
+					"name": "fflags",
+					"value": "fastseek"
+				},
+				{
+					"category": 2,
+					"name": "skip_loop_filter",
+					"value": "48"
+				},
+				{
+					"category": 4,
+					"name": "reconnect",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "enable-accurate-seek",
+					"value": "0"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec-auto-rotate",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec-handle-resolution-change",
+					"value": "1"
+				},
+				{
+					"category": 4,
+					"name": "mediacodec-hevc",
+					"value": "1"
+				},
+				{
+					"category": 1,
+					"name": "dns_cache_timeout",
+					"value": "600000000"
+				}
+			]
+		}
+	]
 }
