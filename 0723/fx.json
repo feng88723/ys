@@ -42,6 +42,43 @@
 			"homePage": "https://1061077908-glitch.github.io/LaoGong.io/玩偶盘搜优化版53.0.html"
 		},
 		{
+			"key": "🌶hongguo",
+			"name": "🌶hongguo",
+			"type": 3,
+			"api": "./py/hongguo.py",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+		{
+			"key": "果果短剧",
+			"name": "🍄|果果 • 短剧",
+			"type": 3,
+			"jar": "./jars/新XBPQ.jar",
+			"api": "csp_XBPQ",
+			"ext": {
+				"请求头": "User-Agent$MOBILE_UA",
+				"编码": "UTF-8",
+				"分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
+				"分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
+			}
+		},
+		{
+			"key": "HonHon",
+			"name": "🐟┆红红┆短剧",
+			"type": 3,
+			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/moyu/1129fish.jar",
+			"api": "csp_HonHon",
+			"searchable": 1,
+			"quickSearch": 1,
+			"genre": "shortdrama",
+			"filterable": 1,
+			"ext": {
+				"host": "https://honhon.wya6.com",
+				"quality": "1080p"
+			}
+		},
+		{
 			"key": "🌶红果-合并集数带弹幕版",
 			"name": "🌶红果-合并集数带弹幕版",
 			"type": 3,
@@ -92,6 +129,20 @@
 			"api": "csp_WebHome",
 			"ext": "./pro/vox_webhome/ext.json",
 			"changeable": 0
+		},
+		{
+      "key": "直播合集",
+      "name": "直播合集",
+      "type": 3,
+      "api": "csp_Nostr",
+      "homePage": "https://huashijie.tv/index.php/live/show.html"
+    },
+		{
+			"key": "各大平台直播合集",
+			"name": "各大平台直播合集",
+			"type": 3,
+			"api": "csp_Nostr",
+			"homePage": "http://d.kstore.dev/download/8699/0412/html/各大平台直播合集.html"
 		},
 		{
 			"key": "各大平台直播合集",
@@ -1250,7 +1301,7 @@
 		},
 		{
 			"key": "玩偶",
-			"name": "🦖|玩偶 • 4K",
+			"name": "🍄|玩偶 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/10241314.png;md5;c1978e5cec469f66f07efd37d39ec26a",
 			"api": "csp_Wogg",
@@ -1269,7 +1320,7 @@
 		},
 		{
 			"key": "快映",
-			"name": "🦖|快映 • 4K",
+			"name": "🍄|快映 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1286,7 +1337,7 @@
 		},
 		{
 			"key": "木偶",
-			"name": "🦖|木偶 • 4K",
+			"name": "🍄|木偶 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/10241314.png;md5;c1978e5cec469f66f07efd37d39ec26a",
 			"api": "csp_PanWebShare",
@@ -1306,7 +1357,7 @@
 		},
 		{
 			"key": "蜡笔",
-			"name": "🦖|蜡笔 • 4K",
+			"name": "🍄|蜡笔 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1327,7 +1378,7 @@
 		},
 		{
 			"key": "闪电",
-			"name": "🦖|闪电 • 4K",
+			"name": "🍄|闪电 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1344,7 +1395,7 @@
 		},
 		{
 			"key": "至臻",
-			"name": "🦖|至臻 • 4K",
+			"name": "🍄|至臻 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1363,7 +1414,7 @@
 		},
 		{
 			"key": "多多",
-			"name": "🦖|多多 • 4K",
+			"name": "🍄|多多 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/10241314.png;md5;c1978e5cec469f66f07efd37d39ec26a",
 			"api": "csp_PanWebShare",
@@ -1382,7 +1433,7 @@
 		},
 		{
 			"key": "欧哥",
-			"name": "🦖|欧哥 • 4K",
+			"name": "🍄|欧哥 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1402,7 +1453,7 @@
 		},
 		{
 			"key": "二小",
-			"name": "🦖|二小 • 4K",
+			"name": "🍄|二小 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1423,7 +1474,7 @@
 		},
 		{
 			"key": "虎斑",
-			"name": "🦖|虎斑 • 4K",
+			"name": "🍄|虎斑 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1440,7 +1491,7 @@
 		},
 		{
 			"key": "py_油管",
-			"name": "🦖|YOUTUBE[PY]",
+			"name": "🍄|YOUTUBE[PY]",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "./py/ytb1_m8.py",
@@ -1454,7 +1505,7 @@
 		},
 		{
 			"key": "人人",
-			"name": "🦖|人人 • 4K",
+			"name": "🍄|人人 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_RenRen",
@@ -1465,7 +1516,7 @@
 		},
 		{
 			"key": "即刻",
-			"name": "🦖|即刻 • 4K",
+			"name": "🍄|即刻 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_Jike",
@@ -1479,7 +1530,7 @@
 		},
 		{
 			"key": "双星",
-			"name": "🦖|双星 • 4K",
+			"name": "🍄|双星 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_ShuangXing",
@@ -1493,7 +1544,7 @@
 		},
 		{
 			"key": "爱盼",
-			"name": "🦖|爱盼 • 4K",
+			"name": "🍄|爱盼 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_AiPan",
@@ -1504,7 +1555,7 @@
 		},
 		{
 			"key": "花卷",
-			"name": "🦖|花卷 • 4K",
+			"name": "🍄|花卷 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShareHJ",
@@ -1522,7 +1573,7 @@
 		},
 		{
 			"key": "八零",
-			"name": "🦖|八零 • 4K",
+			"name": "🍄|八零 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanWebShare",
@@ -1541,7 +1592,7 @@
 		},
 		{
 			"key": "卡卡",
-			"name": "🦖|卡卡 • 4K",
+			"name": "🍄|卡卡 • 4K",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_KKPan",
@@ -1555,7 +1606,7 @@
 		},
 		{
 			"key": "阿里云盘",
-			"name": "🦖|阿里 • 云盘",
+			"name": "🍄|阿里 • 云盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanAli",
@@ -1569,7 +1620,7 @@
 		},
 		{
 			"key": "夸克网盘",
-			"name": "🦖|夸克 • 网盘",
+			"name": "🍄|夸克 • 网盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanQuark",
@@ -1583,7 +1634,7 @@
 		},
 		{
 			"key": "UC网盘",
-			"name": "🦖|UC • 网盘",
+			"name": "🍄|UC • 网盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanUC",
@@ -1597,7 +1648,7 @@
 		},
 		{
 			"key": "百度网盘",
-			"name": "🦖|百度 • 网盘",
+			"name": "🍄|百度 • 网盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanBaidu",
@@ -1611,7 +1662,7 @@
 		},
 		{
 			"key": "迅雷云盘",
-			"name": "🦖|迅雷 • 云盘",
+			"name": "🍄|迅雷 • 云盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanXunlei",
@@ -1625,7 +1676,7 @@
 		},
 		{
 			"key": "光鸭云盘",
-			"name": "🦖|光鸭 • 云盘",
+			"name": "🍄|光鸭 • 云盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanGuangya",
@@ -1639,7 +1690,7 @@
 		},
 		{
 			"key": "天翼云盘",
-			"name": "🦖|天翼 • 云盘",
+			"name": "🍄|天翼 • 云盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanTianyi",
@@ -1653,7 +1704,7 @@
 		},
 		{
 			"key": "123云盘",
-			"name": "🦖|123 • 云盘",
+			"name": "🍄|123 • 云盘",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_Pan123",
@@ -1667,7 +1718,7 @@
 		},
 		{
 			"key": "觅盘",
-			"name": "🦖|觅盘 • 搜索",
+			"name": "🍄|觅盘 • 搜索",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_MiPan",
@@ -1678,7 +1729,7 @@
 		},
 		{
 			"key": "盘搜",
-			"name": "🦖|盘搜 • 搜索",
+			"name": "🍄|盘搜 • 搜索",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_PanSou",
@@ -1689,7 +1740,7 @@
 		},
 		{
 			"key": "百酷",
-			"name": "🦖|百酷 • 搜索",
+			"name": "🍄|百酷 • 搜索",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_Baiku",
@@ -1700,7 +1751,7 @@
 		},
 		{
 			"key": "酷乐",
-			"name": "🦖|酷乐 • 搜索",
+			"name": "🍄|酷乐 • 搜索",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_KuLe",
@@ -1711,7 +1762,7 @@
 		},
 		{
 			"key": "鬼鬼",
-			"name": "🦖|鬼鬼 • 搜索",
+			"name": "🍄|鬼鬼 • 搜索",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_GuiGui",
@@ -1722,7 +1773,7 @@
 		},
 		{
 			"key": "趣盘",
-			"name": "🦖|趣盘 • 搜索",
+			"name": "🍄|趣盘 • 搜索",
 			"type": 3,
 			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1018.png;md5;bbb5214a2ba3724821c5f8d2db5071dc",
 			"api": "csp_QuPanSo",
@@ -1733,7 +1784,7 @@
 		},
 		{
 			"key": "果果短剧",
-			"name": "🦖|果果 • 短剧",
+			"name": "🍄|果果 • 短剧",
 			"type": 3,
 			"jar": "./jars/新XBPQ.jar",
 			"api": "csp_XBPQ",
