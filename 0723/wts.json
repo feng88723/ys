@@ -14,6 +14,7 @@
 			"ext": {
 				"apiUrls":[
 					"http://192.168.31.22:9321/87654321",
+					"http://192.168.31.16:9321/87654321",
 					"https://dm.syemby.com/shunyingdm",
 					"https://dmk.abai.ccwu.cc/api/v1/abaibai",
 					"https://danmu.cynn.top/cynnsq",
@@ -109,21 +110,12 @@
 			"changeable": 0
 		},
 		{
-			"key": "🌶央视频直播-yangshipin",
-			"name": "🌶央视频直播-yangshipin",
+			"key": "直播合集",
+			"name": "直播合集",
 			"type": 3,
-			"api": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/py/央视频直播-yangshipin.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
+			"api": "csp_Nostr",
+			"homePage": "https://huashijie.tv/index.php/live/show.html"
 		},
-		{
-      "key": "直播合集",
-      "name": "直播合集",
-      "type": 3,
-      "api": "csp_Nostr",
-      "homePage": "https://huashijie.tv/index.php/live/show.html"
-    },
 		{
 			"key": "各大平台直播合集",
 			"name": "各大平台直播合集",
@@ -1003,15 +995,6 @@
 			"timeout": 60
 		},
 		{
-			"key": "🌶汽水音乐[音]",
-			"name": "🌶汽水音乐[音]",
-			"type": 3,
-			"api": "./py/汽水音乐.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
-		},
-		{
 			"key": "🌶短剧聚合",
 			"name": "🌶短剧聚合",
 			"type": 3,
@@ -1118,15 +1101,6 @@
 			}
 		},
 		{
-			"key": "🌶wbbb1_spider",
-			"name": "🌶wbbb1_spider",
-			"type": 3,
-			"api": "./py/wbbb1_spider.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
-		},
-		{
 			"key": "🌶农民影视",
 			"name": "🌶农民影视",
 			"type": 3,
@@ -1191,56 +1165,10 @@
 			"filterable": 1
 		},
 		{
-			"key": "🌶猎手影视",
-			"name": "[py]🌶猎手影视",
-			"type": 3,
-			"api": "./py/猎手影视.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
-		},
-		{
-			"key": "🌶剧王短剧",
-			"name": "[短]🌶剧王短剧",
-			"type": 3,
-			"类型": "短剧",
-			"api": "./py/剧王短剧.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
-		},
-		{
-			"key": "🌶一影视",
-			"name": "[py]🌶一影视",
-			"type": 3,
-			"api": "./py/壹影视.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
-		},
-		{
 			"key": "🌶hbotv",
 			"name": "[py]🌶hbotv",
 			"type": 3,
 			"api": "./py/hbotv.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
-		},
-		{
-			"key": "🌶麻雀视频",
-			"name": "[py]🌶麻雀视频",
-			"type": 3,
-			"api": "./py/麻雀视频.py",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1
-		},
-		{
-			"key": "🌶E佬苹果",
-			"name": "[py]🌶E佬苹果",
-			"type": 3,
-			"api": "./py/E佬苹果.py",
 			"searchable": 1,
 			"quickSearch": 1,
 			"filterable": 1
@@ -1255,10 +1183,32 @@
 			"filterable": 1
 		},
 		{
+			"key": "⚜️yck0",
+			"name": "⚜️yck0",
+			"type": 3,
+			"jar": "./jars/新XBPQ.jar",
+			"api": "csp_XBPQ",
+			"ext": {
+				"数组": "p:.sb-film-one",
+				"链接": "p:->href",
+				"图片": "p:->data-original",
+				"标题": "p:->title",
+				"副标题": "p:.other->text",
+				"线路数组": "p:li li",
+				"线路标题": "p:->text",
+				"播放数组": "p:.videourl",
+				"倒序": "0",
+				"播放列表": "p:a[不含:APP]",
+				"播放标题": "p:->text",
+				"播放链接": "p:->href",
+				"分类url": "https://www.yck0.cn/search.php?page={catePg}&searchtype=5&tid={cateId}&year={year}&area={area};;d1",
+				"分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$30#"
+			}
+		},
+		{
 			"key": "🍅yck0",
 			"name": "🍅yck0",
 			"type": 3,
-			"jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/jars/新XBPQ.jar",
 			"api": "csp_XBPQ",
 			"searchable": 1,
 			"quickSearch": 1,
@@ -1267,11 +1217,11 @@
 				"请求头": "User-Agent$MOBILE_UA",
 				"主页url": "https://www.yck0.cn",
 				"编码": "UTF-8",
-				"数组": "sb-link-hover&&</div></div>",
+				"数组": "sb-link-hover&&</a>",
 				"标题": "title=\"&&\"",
 				"图片": "data-original=\"&&\"",
 				"链接": "href=\"&&\"",
-				"线路数组": "-ico-player ico-Azhan&&</li>",
+				"线路数组": "sb-ico-player&&</li>",
 				"线路标题": "🍅+>&&</sup",
 				"播放数组": "videourl clearfix&&</ul>",
 				"播放列表": "<a&&/a>[不包含:APP秒播]",
@@ -1281,23 +1231,6 @@
 				"分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$30#",
 				"类型": "动作片$5#爱情片$6#科幻片$7#恐怖片$8#战争片$9#喜剧片$10#纪录片$11#剧情片$12#悬疑片$28#犯罪片$29||国产剧$13#港剧$14#欧美剧$15#韩剧$16#台湾剧$32#日本剧$33#海外剧$34#泰剧$42#亚洲剧$60||国产综艺$45#日韩综艺$46#港台综艺$47#欧美综艺$48||海外动漫$54#国产动漫$49#日韩动漫$50#欧美动漫$51#动漫电影$52#港台动漫$53||空||",
 				"剧情值": "解密&乡村&都市&少儿&对话&搞笑&恐怖&宫廷&剧情&言情&家庭&励志&偶像&时装&年代&悬疑&古装&热血&同人&耽美"
-			}
-		},
-		{
-			"key": "🍅59Vsp",
-			"name": "🍅59Vsp",
-			"type": 3,
-			"api": "csp_XBPQ",
-			"ext": {
-				"线路数组": "module-tab-item tab-item&&</div",
-				"线路标题": "span>&&<+small>&&<",
-				"播放数组": "module-play-list-content module-play-list-base&&</div></div",
-				"播放列表": "<a&&</a>",
-				"播放链接": "href=\"&&\"",
-				"播放标题": ">&&</",
-				"搜索url": "https://www.59v.net/vodsearch/{wd}----------{pg}---/",
-				"分类url": "https://www.59v.net/vodshow/{cateId}-{area}---{lang}----{catePg}---{year}/",
-				"分类": "电影$1#电视剧$2#综艺$3#动漫$4"
 			}
 		},
 		{
@@ -1315,7 +1248,7 @@
 				"线路标题": "p:->text",
 				"播放数组": "p:.fed-play-item",
 				"倒序": "0",
-				"播放列表": "p:a",
+				"播放列表": "p:a[不含:排序]",
 				"播放标题": "p:->text",
 				"播放链接": "p:->href",
 				"分类": "电影$dianying#连续剧$lianxuju#综艺$zongyi#动漫$dongman#短剧$duanju#音乐$yinyue#直播$zhibo#",
@@ -1324,28 +1257,50 @@
 		},
 		{
 			"key": "🍅微云tv",
+			"name": "🍅微云tv",
+			"type": 3,
+			"api": "csp_XBPQ",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": {
+				"请求头": "User-Agent$MOBILE_UA",
+				"编码": "UTF-8",
+				"主页url": "https://www.weiyuntv.com",
+				"数组": "hl-item-thumb&&</li",
+				"标题": "title=\"&&\"",
+				"图片": "data-original=\"&&\"",
+				"副标题": "remarks\">&&<",
+				"链接": "href=\"&&\"",
+				"简介":"hl-content-text\"&&<em",
+				"播放列表": "<a&&</a>",
+				"播放链接": "href=\"&&\"",
+				"播放标题": ">&&</",
+				"搜索url": "https://www.weiyuntv.com/vodsearch/{wd}----------{pg}---.html",
+				"分类url": "https://www.weiyuntv.com/vodshow/{cateId}--------{catePg}---.html",
+				"分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$43#午夜版$20#"
+			}
+		},
+		{
+			"key": "⚜️微云tv",
 			"name": "⚜️微云tv",
 			"type": 3,
 			"jar": "./jars/新XBPQ.jar",
 			"api": "csp_XBPQ",
 			"ext": {
-				"请求头": "User-Agent$MOBILE_UA",
-				"编码": "UTF-8",
 				"数组": "p:.hl-list-item",
-				"标题": "p:->title",
+				"链接": "p:->href",
 				"图片": "p:->data-original",
-				"副标题": "p:remarks->text",
-				"主页url": "https://www.weiyuntv.com",
-				"线路数组": "p:.hl-plays-from a",
-				"线路标题": "p:->text",
+				"标题": "p:->title",
+				"副标题": "p:.remarks->text",
+			
 				"播放数组": "p:.hl-plays-list",
 				"倒序": "0",
 				"播放列表": "p:a",
 				"播放标题": "p:->text",
 				"播放链接": "p:->href",
-				"跳转播放链接": "const playUrls =*\":\"&&\"",
-				"分类url": "https://www.weiyuntv.com/vodshow/{cateId}--------{catePg}---.html",
-				"分类": "电影$1#连续剧$2#短剧$43#综艺$3#动漫$4#体育频道$5#"
+			"分类url": "https://www.weiyuntv.com/vodshow/{cateId}--------{catePg}---.html",
+				"分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$43#午夜版$20#"
 			}
 		},
 		{
@@ -1831,29 +1786,6 @@
 			}
 		},
 		{
-			"key": "jcgonzal",
-			"name": "⚜️jcgonzal[漫剧]",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"主页": "https://www.jcgonzalez.net/tv/47.html",
-				"数组": "p:.col8",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"线路数组": "p:.panel-hd h3[必含:路]",
-				"线路标题": "p:->text",
-				"播放数组": "p:.shoutu-playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "电影$1#电视剧$2#短剧$3#AI漫剧$47#动漫$4#综艺$5#",
-				"分类url": "https://www.jcgonzalez.net/tv/{cateId}/area/{area}/lang/{lang}/page/{catePg}/year/{year}.html"
-			}
-		},
-		{
 			"key": "hanyuxn",
 			"name": "⚜️hanyuxn[漫剧]",
 			"type": 3,
@@ -1903,30 +1835,6 @@
 				"分类": "电影$1#电视剧$2#短剧$3#动漫$4#漫剧$47#综艺$5#网飞电影$49#网飞自制剧$50#",
 				"类型": "剧情片$6#动作片$7#冒险片$8#喜剧片$9#奇幻片$10#恐怖片$11#悬疑片$16#惊悚片$17||国产剧$12#港剧$13#韩剧$14#日剧$15#泰剧$23#台剧$24#欧美剧$25#新马剧$26||总裁短剧$41#神豪短剧$42#穿越重生短剧$43#都市短剧$44#年代短剧$45#长篇剧场$46||国产动漫$36#日本动漫$37#韩国动漫$38#欧美动漫$39#港台动漫$40||空||国产综艺$30#港台综艺$31#韩国综艺$32#日本综艺$33#欧美综艺$35||空||空||",
 				"分类url": "https://www.cnmacheng.com/webtv/{cateId}/area/{area}/lang/{lang}/page/{catePg}/year/{year}.html"
-			}
-		},
-		{
-			"key": "⚜️rinterad",
-			"name": "⚜️rinterad[漫剧]",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"主页": "https://www.rinterada.com",
-				"数组": "p:.col8",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:->p",
-				"线路数组": "p:h3",
-				"线路标题": "p:->text[必含:线]",
-				"播放数组": "p:.shoutu-playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.rinterada.com/tv/{cateId}/area/{area}/lang/{lang}/page/{catePg}/year/{year}.html"
 			}
 		},
 		{
@@ -2099,31 +2007,6 @@
 			}
 		},
 		{
-			"key": "2345sp",
-			"name": "2345sp[漫剧]",
-			"type": 3,
-			"api": "csp_XBPQ",
-			"ext": {
-				"主页": "https://www.2345sp.com",
-				"数组": "stui-vodlist__thumb&&</li",
-				"标题": "title=\"&&\"",
-				"图片": "data-original=\"&&\"",
-				"副标题": "text-right\">&&<",
-				"链接": "href=\"&&\"",
-				"导演": "🍅+导演：&&</p",
-				"演员": "🍅+主演：&&</a>&nbsp;</p>",
-				"简介": "🍅+detail-sketch\">&&</span",
-				"线路数组": "\\#playlist&&</li>",
-				"线路标题": ">&&</a",
-				"播放数组": "div id=\"playlist&&</ul",
-				"播放列表": "<a&&</a>",
-				"播放链接": "href=\"&&\"",
-				"播放标题": ">&&</",
-				"分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$5#",
-				"分类url": "https://www.2345sp.com/vodshow/{cateId}-{area}-------{catePg}---{year}.html"
-			}
-		},
-		{
 			"key": "⚜️dinghom",
 			"name": "⚜️dinghom",
 			"type": 3,
@@ -2173,79 +2056,6 @@
 			}
 		},
 		{
-			"key": "⚜️concepp",
-			"name": "⚜️concepp[漫剧]",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"主页": "https://www.conceppt.com/tv/47/year/2026.html",
-				"数组": "p:.item-con",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:->hot",
-				"线路数组": "p:.nav-tabs li",
-				"线路标题": "p:->text",
-				"播放数组": "p:.episodes-list",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "电影$1#电视剧$2#漫剧$47#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.conceppt.com/tv/{cateId}/page/{catePg}/year/{year}.html"
-			}
-		},
-		{
-			"key": "⚜️bigdam",
-			"name": "⚜️bigdam[漫剧]",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"主页": "https://www.bigdamndeal.com",
-				"数组": "p:.nx_card",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->title",
-				"副标题": "p:.nx_hv_sub.nx_hv_blurb->text",
-				"线路数组": "p:.nx_src",
-				"线路标题": "p:->text",
-				"播放数组": "p:.nx_eps",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "电影$1#电视剧$2#漫剧$47#短剧$3#动漫$4#综艺$5#TAG#",
-				"分类url": "https://www.bigdamndeal.com/tv/{cateId}/area/{area}/lang/{lang}/page/{catePg}/year/{year}.html"
-			}
-		},
-		{
-			"key": "⚜️bjsand",
-			"name": "⚜️bjsand",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.stui-vodlist__box",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:->m9irbge-mlhmyk-cxdvesqkp-ul",
-				"线路数组": "p:.bottom-line",
-				"线路标题": "p:->text",
-				"播放数组": "p:.stui-content__playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#短剧$duanju#",
-				"类型": "动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#战争片$zhanzhegnpian#动画片$donghuapian#犯罪片$fanzuipian#奇幻片$qihuanpian#灾难片$zainanpian#悬疑片$xuanyipian#纪录片$jilupian#其他片$qitapian||国产剧$guochanju#欧美剧$oumeiju#韩剧$hanju#日剧$riju#港剧$gangju#台湾剧$taiwanju#泰剧$taiju||大陆综艺$daluzongyi#港台综艺$gangtaizongyi#日韩综艺$rihanzongyi#欧美综艺$oumeizongyi||国产动漫$guochandongman#日本动漫$ribendongman#欧美动漫$oumeidongman#海外动漫$haiwaidongman||空||",
-				"搜索url": "https://www.xinm818.com/search/",
-				"分类url": "https://bjsandu.com/so-show/{cateId}-{area}---{lang}----{catePg}---{year}.html"
-			}
-		},
-		{
 			"key": "⚜️xinm8",
 			"name": "⚜️xinm8",
 			"type": 3,
@@ -2266,122 +2076,6 @@
 				"播放链接": "p:->href",
 				"分类": "短剧$36#电影$1#电视剧$2#综艺$3#动漫$4#动画片$35#",
 				"分类url": "https://www.hnzmhj.com/vodshow/{cateId}-{area}---{lang}----{catePg}---{year}.html"
-			}
-		},
-		{
-			"key": "⚜️buyanyli",
-			"name": "⚜️buyanyli[漫剧]",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.col-xs-4",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:.vtitle.text-right->text",
-				"线路数组": "p:.ewave-tab",
-				"线路标题": "p:->text",
-				"播放数组": "p:.ewave-playlist-content",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "电影$1#电视剧$2#AI漫剧$47#短剧$3#动漫$4#综艺$5#",
-				"类型": "剧情片$6#动作片$7#冒险片$8#喜剧片$9#奇幻片$10#恐怖片$11#悬疑片$16#惊悚片$17||国产剧$12#港剧$13#韩剧$14#日剧$15#泰剧$23#台剧$24#欧美剧$25#新马剧$26||空||总裁短剧$41#神豪短剧$42#穿越重生短剧$43#都市短剧$44#年代短剧$45#长篇剧场$46||国产动漫$36#日本动漫$37#韩国动漫$38#欧美动漫$39#港台动漫$40#||国产综艺$30#港台综艺$31#韩国综艺$32#日本综艺$33#欧美综艺$35||",
-				"分类url": "https://www.buyanylight.com/tv/{cateId}/area/{area}/lang/{lang}/page/{catePg}/year/{year}.html"
-			}
-		},
-		{
-			"key": "⚜️laoded",
-			"name": "⚜️laoded[漫剧]",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.p1",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:->other i",
-				"线路数组": "p:.playfrom",
-				"线路标题": "p:->text",
-				"播放数组": "p:.videourl",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "漫剧$manju#电影$dianying#电视剧$dianshiju#动漫$dongman#综艺$zongyi#短剧$duanju#邵氏电影$Shaoshidianying#Netflix电影$Netflixdianying#Netflix自制剧$Netflixzizhiju#",
-				"分类url": "https://www.laodedy.com/category/{cateId}_{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️k2vluta",
-			"name": "⚜️k2vluta[漫剧]",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-padding",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.fed-list-title.fed-part-eone->text",
-				"副标题": "p:.fed-list-remarks.fed-text-center->text",
-				"线路数组": "p:.fed-tabs-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-tabs-btm",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.k2vlutase.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️snoopt",
-			"name": "⚜️snoopt",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.lazyload",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:->text-right",
-				"线路数组": "p:.bottom-line",
-				"线路标题": "p:->text",
-				"播放数组": "p:.stui-content__playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.snooptank.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️petsdiari",
-			"name": "⚜️petsdiari",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-padding",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.fed-list-title.fed-part-eone->text",
-				"副标题": "p:->fed-text-center",
-				"线路数组": "p:.fed-tabs-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-tabs-btm",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.petsdiaries.com/tv/{cateId}/page/{catePg}.html"
 			}
 		},
 		{
@@ -2454,191 +2148,6 @@
 			}
 		},
 		{
-			"key": "⚜️bzoller",
-			"name": "⚜️bzoller",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.col-xs-4",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.text-row-xs-2->text",
-				"副标题": "p:.text-row-1->text",
-				"线路数组": "p:.tab-box li",
-				"线路标题": "p:->text",
-				"播放数组": "p:.ewave-tab-content",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.bzoller.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️living",
-			"name": "⚜️living",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.pic",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:->text",
-				"线路数组": "p:.ewave-tab",
-				"线路标题": "p:->text",
-				"播放数组": "p:.ewave-tab-content",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.livingleigh.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️parare",
-			"name": "⚜️parare",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.lazyload",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:.text-right->text",
-				"线路数组": "p:.nav.nav-tabs li",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fptc-content__list",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.pararegalar.net/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️touch2",
-			"name": "⚜️touch2",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-col-sm3",
-				"链接": "p:->href",
-				"图片": "p:->style[替换:background-image: url(>>空#);>>]",
-				"标题": "p:.fed-list-title.fed-part-eone->text",
-				"副标题": "p:.fed-text-center->text",
-				"线路数组": "p:.fed-drop-head",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-part-rows.detail-play-list",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#爽文短剧$lunlipian#精品日韩$jingpinrihan#",
-				"分类url": "http://touch2.amazeui.org/type/{cateId}-{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️bodyni",
-			"name": "⚜️bodyni",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-col-sm3",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.fed-list-title.fed-part-eone->text",
-				"副标题": "p:.fed-text-center1->text",
-				"线路数组": "p:.fed-tabs-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-tabs-btm",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.bodyninniku.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️buddy",
-			"name": "⚜️buddy",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.sv-card",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->title",
-				"副标题": "p:.sv-meta.sv-ell->text",
-				"线路数组": "p:.sv-panel-h",
-				"线路标题": "p:->text[必含:线]",
-				"播放数组": "p:.sv-eps",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.buddy-idol.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️dayofri",
-			"name": "⚜️dayofri",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.pc",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->alt",
-				"副标题": "p:.mt->text",
-				"线路数组": "p:.src",
-				"线路标题": "p:->text",
-				"播放数组": "p:.eps-full",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.dayofrights.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️smxljc",
-			"name": "⚜️smxljc",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.vod-item",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.text-row-xs-2 a",
-				"副标题": "p:.text-row-1->text",
-				"线路数组": "p:.ewave-tab a",
-				"线路标题": "p:->text",
-				"播放数组": "p:.ewave-playlist-content",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#短剧$duanju#",
-				"类型": "动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#战争片$zhanzhengpian#纪录片$jilupian#香港电影$xianggangdianying#动漫电影$dongmandianying||国产剧$guochanju#香港剧$xianggangju#台湾剧$taiwanju#日本剧$ribenju#泰国剧$taiguoju#韩国剧$hanguoju#欧美剧$oumeiju#海外剧$haiwaiju||大陆综艺$daluzongyi#港台综艺$gangtaizongyi#日韩综艺$rihanzongyi#欧美综艺$oumeizongyi||国产动漫$guochandongman#日韩动漫$rihandongman#港台动漫$gangtaidongman#欧美动漫$oumeidongman#有声动漫$youshengdongman#海外动漫$haiwaidongman#动画片$donghuapian||女频恋爱$nvpinlianai#反转爽剧$fanzhuanshuangju#年代穿越$niandaichuanyue#脑洞悬疑$naodongxuanyi#现代都市$xiandaidushi#古装仙侠$guzhuangxianxia#热血剧情$rexuejuqing||",
-				"分类url": "https://smxljc.com/vodtype/{cateId}-{catePg}.html"
-			}
-		},
-		{
 			"key": "⚜️zcwscl",
 			"name": "⚜️zcwscl",
 			"type": 3,
@@ -2659,98 +2168,6 @@
 				"播放链接": "p:->href",
 				"分类": "电影$1#电视剧$2#综艺$3#动漫$4#爽文短剧$30#伦理片$36#",
 				"分类url": "https://www.zcwscl2.com/type/{cateId}-{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️livetwid",
-			"name": "⚜️livetwid",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.lazyload",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:.text-right->text",
-				"线路数组": "p:.bottom-line",
-				"线路标题": "p:->text",
-				"播放数组": "p:.stui-content__playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#",
-				"分类url": "https://www.livetwiddle.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️okidoki",
-			"name": "⚜️okidoki",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.lazyload",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:.text-right->text",
-				"线路数组": "p:.nav-tabs li",
-				"线路标题": "p:->text",
-				"播放数组": "p:.myui-content__list",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.okidokiteam.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️applep",
-			"name": "⚜️applep",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.lazyload",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:.text-center->text",
-				"线路数组": "p:.bottom-line",
-				"线路标题": "p:->text[必含:线]",
-				"播放数组": "p:.moive-content__playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.applepink.net/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️gembi",
-			"name": "⚜️gembi",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-col-xs4",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.fed-list-title->text",
-				"副标题": "p:.fed-text-center span",
-				"线路数组": "p:.fed-tabs-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-tabs-btm",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.gembikini.com/tv/{cateId}/page/{catePg}.html"
 			}
 		},
 		{
@@ -2777,52 +2194,6 @@
 			}
 		},
 		{
-			"key": "⚜️rijasof",
-			"name": "⚜️rijasof",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-col-xs4",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.fed-list-title.fed-part-eone->text",
-				"副标题": "p:.fed-text-center1->text",
-				"线路数组": "p:.fed-tabs-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-tabs-btm",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.rijasoft.com/tv/{cateId}/page/{catePg}[工具:消息].html"
-			}
-		},
-		{
-			"key": "⚜️hideshi",
-			"name": "⚜️hideshi",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.nx_card",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->alt",
-				"副标题": "p:.nx_hv_blurb->text",
-				"线路数组": "p:.nx_src",
-				"线路标题": "p:->text",
-				"播放数组": "p:.nx_eps",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.hideshima.net/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
 			"key": "⚜️wukong",
 			"name": "⚜️wukong",
 			"type": 3,
@@ -2843,29 +2214,6 @@
 				"播放链接": "p:->href",
 				"分类": "电影$1#连续剧$2#动漫$3#综艺$4#短剧$5#理论片$29#",
 				"分类url": "https://wukongdy8.com/video/{cateId}-{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️cleverm",
-			"name": "⚜️cleverm",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.sv-card",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->title",
-				"副标题": "p:.sv-meta.sv-ell->text",
-				"线路数组": "p:.sv-panel-h[必含:线]",
-				"线路标题": "p:->text",
-				"播放数组": "p:.sv-eps",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.clevermanka.net/tv/{cateId}/page/{catePg}.html"
 			}
 		},
 		{
@@ -2892,52 +2240,6 @@
 			}
 		},
 		{
-			"key": "⚜️trace",
-			"name": "⚜️trace",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-list-item",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.fed-list-title.fed-part-eone->text",
-				"副标题": "p:.fed-text-center->text",
-				"线路数组": "p:.fed-tabs-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-tabs-btm",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.traceba.net/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️ymsta",
-			"name": "⚜️ymsta",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.zj-grid a",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->alt",
-				"副标题": "p:.title->text",
-				"线路数组": "p:.zj-line-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.zj-eps-panel",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.ymstarenm.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
 			"key": "⚜️jsou",
 			"name": "⚜️jsou",
 			"type": 3,
@@ -2959,52 +2261,6 @@
 				"分类": "电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#短剧$duanju#",
 				"类型": "动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#犯罪片$fanzuipian#战争片$zhanzhengpian#纪录片$jilupian#悬疑片$xuanyipian#动画片$donghuapian#奇幻片$qihuanpian#邵氏电影$shaoshidianying||国产剧$guochanju#香港剧$xianggangju#台湾剧$taiwanju#美国剧$meiguoju#韩国剧$hanguoju#日本剧$ribenju#海外剧$haiwaiju#泰剧$taiju||大陆综艺$daluzongyi#日韩综艺$rihanzongyi#港台综艺$gangtaizongyi#欧美综艺$oumeizongyi#演唱会$yanchanghui||国产动漫$guochandongman#日韩动漫$rihandongman#欧美动漫$oumeidongman#港台动漫$gangtaidongman#海外动漫$haiwaidongman||有声动漫$youshengdongman#女频恋爱$nvpinlianai#反转爽剧$fanzhuanshuangju#脑洞悬疑$naodongxuanyi#年代穿越$niandaichuanyue#古装仙侠$guzhuangxianxia#现代都市$xiandaidushi#擦边短剧$cabianduanju#漫剧$manju||",
 				"分类url": "https://www.jsou.cc/vod/show/{cateId}--------{catePg}---.html"
-			}
-		},
-		{
-			"key": "⚜️lakhan",
-			"name": "⚜️lakhan",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.hc",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->alt",
-				"副标题": "p:.sc->text",
-				"线路数组": "p:.line-name",
-				"线路标题": "p:->text",
-				"播放数组": "p:.mac-eps-panel",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.lakhanys.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️qmwh1",
-			"name": "⚜️qmwh1",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.row",
-				"链接": "p:->href",
-				"图片": "p:->src",
-				"标题": "p:->title",
-				"副标题": "p:.meta->text",
-				"线路数组": "p:.src",
-				"线路标题": "p:->text",
-				"播放数组": "p:.eps-full",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.qmwh18.com/tv/{cateId}/page/{year}.html"
 			}
 		},
 		{
@@ -3077,29 +2333,6 @@
 			}
 		},
 		{
-			"key": "⚜️alfred",
-			"name": "⚜️alfred",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.stui-vodlist__box",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:.text-right->text",
-				"线路数组": "p:.bottom-line",
-				"线路标题": "p:->text",
-				"播放数组": "p:.stui-content__playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.lake-alfred.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
 			"key": "⚜️free9",
 			"name": "⚜️free9",
 			"type": 3,
@@ -3143,52 +2376,6 @@
 				"播放链接": "p:->href",
 				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
 				"分类url": "https://www.jojosport.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️shirada",
-			"name": "⚜️shirada",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.lazyload",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:->title",
-				"副标题": "p:.text-right->text",
-				"线路数组": "p:.bottom-line",
-				"线路标题": "p:->text",
-				"播放数组": "p:.stui-content__playlist",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.shiradama.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "⚜️uartsr",
-			"name": "⚜️uartsr",
-			"type": 3,
-			"jar": "./jars/新XBPQ.jar",
-			"api": "csp_XBPQ",
-			"ext": {
-				"数组": "p:.fed-list-item",
-				"链接": "p:->href",
-				"图片": "p:->data-original",
-				"标题": "p:.fed-list-title.fed-part-eone->text",
-				"副标题": "p:.fed-text-center->text",
-				"线路数组": "p:.fed-tabs-btn",
-				"线路标题": "p:->text",
-				"播放数组": "p:.fed-tabs-btm",
-				"倒序": "0",
-				"播放列表": "p:a",
-				"播放标题": "p:->text",
-				"播放链接": "p:->href",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.uartsradio.com/tv/{cateId}/page/{catePg}.html"
 			}
 		},
 		{
@@ -3265,35 +2452,6 @@
 				"播放标题": ">&&</",
 				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
 				"分类url": "https://www.falcslab.com/tv/{cateId}/page/{catePg}.html"
-			}
-		},
-		{
-			"key": "🍅idealno",
-			"name": "🍅idealno",
-			"type": 3,
-			"api": "csp_XBPQ",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": {
-				"请求头": "User-Agent$MOBILE_UA",
-				"编码": "UTF-8",
-				"数组": "_self&&</a",
-				"标题": "title=\"&&\"",
-				"图片": "data-src=\"&&\"",
-				"副标题": "ft2\">&&<",
-				"链接": "href=\"&&\"",
-				"导演": "🍅+导演：&&</p",
-				"演员": "🍅+主演：&&</p",
-				"简介": "🍅+line-height:1.9\">&&</span",
-				"线路数组": "swiper-slide&&</a>",
-				"线路标题": "/i>&nbsp;&&</span",
-				"播放数组": "anthology-list-play&&</ul",
-				"播放列表": "<a&&</a>",
-				"播放链接": "href=\"&&\"",
-				"播放标题": ">&&</",
-				"分类": "AI漫剧$47#电影$1#电视剧$2#短剧$3#动漫$4#综艺$5#网飞新剧$48#网飞电影$49#网飞自制剧$50#",
-				"分类url": "https://www.idealnogo.net/tv/{cateId}/page/{catePg}.html"
 			}
 		},
 		{
@@ -8520,7 +7678,13 @@
 		{
 			"name": "🐬局域网16",
 			"type": 0,
-			"url": "http://192.168.31.16:3000",
+			"url": "http://192.168.31.16:1234",
+			"playerType": 2
+		},
+		{
+			"name": "🐬局域网1905",
+			"type": 0,
+			"url": "http://192.168.31.16:1905",
 			"playerType": 2
 		},
 		{
