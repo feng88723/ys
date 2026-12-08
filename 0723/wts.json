@@ -60,6 +60,14 @@
 			"filterable": 1
 		},
 		{
+      "key" : "🍄星芽短剧",
+      "name" : "🍄星芽 • 短剧",
+      "type" : 3,
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/xs/1208spider.jar",
+      "api" : "csp_ShortXingya",
+      "genre" : "shortdrama"
+    },
+		{
 			"key": "果果短剧",
 			"name": "🍄|果果 • 短剧",
 			"type": 3,
@@ -335,7 +343,7 @@
 			"changeable": 1,
 			"ext": {
 				"sites": "https://www.wogg.net,https://woggpan.888484.xyz",
-				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/json/wogg.json",
+				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/pro/json/wogg.json",
 				"proxy": "noproxy"
 			}
 		},
@@ -351,7 +359,7 @@
 			"timeout": 60,
 			"ext": {
 				"sites": "https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz",
-				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/json/wogg2.json",
+				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/pro/json/wogg2.json",
 				"proxy": "noproxy"
 			}
 		},
@@ -367,7 +375,7 @@
 			"timeout": 60,
 			"ext": {
 				"sites": "http://tvpanpan.site,https://www.mmpanpan.site",
-				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/json/wogg2.json",
+				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/pro/json/wogg2.json",
 				"proxy": "noproxy"
 			}
 		},
@@ -383,7 +391,7 @@
 			"timeout": 60,
 			"ext": {
 				"sites": "http://sd.sduc.site,http://shandian.blog",
-				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/json/wogg2.json",
+				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/pro/json/wogg2.json",
 				"proxy": "noproxy"
 			}
 		},
@@ -399,7 +407,7 @@
 			"timeout": 60,
 			"ext": {
 				"sites": "https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net",
-				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/json/wogg2.json",
+				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/pro/json/wogg2.json",
 				"proxy": "noproxy"
 			}
 		},
@@ -415,7 +423,7 @@
 			"timeout": 60,
 			"ext": {
 				"sites": "https://woog.430520.xyz,https://woog.nxog.eu.org",
-				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/json/wogg2.json",
+				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/pro/json/wogg2.json",
 				"proxy": "noproxy"
 			}
 		},
@@ -431,7 +439,7 @@
 			"timeout": 60,
 			"ext": {
 				"sites": "http://38.76.197.172:16969",
-				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/json/wogg2.json",
+				"filters": "https://ghfast.top/https://raw.githubusercontent.com/feng88723/ys/refs/heads/main/0723/pro/json/wogg2.json",
 				"proxy": "noproxy"
 			}
 		},
