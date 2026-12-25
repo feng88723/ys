@@ -24,6 +24,91 @@
 			"changeable": 0
 		},
 		{
+            "key": "PikPak分享",
+            "name": "PikPak分享",
+            "type": 3,
+            "api": "./py/PikPak分享-v1.py",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "https://mypikpak.com/s/VOzS7c4Lpa03GLt4goIM2zZSo2"
+        },
+        {
+  "key": "zhenguojian2",
+  "name": "真果鉴2[短]",
+  "type": 3,
+  "api": "./py/zhenguojian2.py",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+},
+{
+    "key": "聚果鉴",
+    "name": "聚果鉴[短]",
+    "type": 3,
+    "api": "./py/juguojian.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "changeable": 1,
+    "category": "短剧",
+    "timeout": 60
+},
+        {
+			"key": "🌶安博直播-修复版",
+			"name": "🌶安博直播-修复版",
+			"type": 3,
+			"api": "./py/anbo_live.py",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+		{
+			"key": "🌶黄豆魔改短剧-huangdou-mogai",
+			"name": "🌶黄豆魔改短剧-huangdou-mogai",
+			"type": 3,
+			"api": "./py/黄豆魔改短剧-huangdou-mogai.py",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+        {
+			"key": "🌶爱豆研究所",
+			"name": "🌶爱豆研究所",
+			"type": 3,
+			"api": "./py/爱豆研究所.py",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+		{
+			"key": "🌶黄豆擦边",
+			"name": "🌶黄豆擦边",
+			"type": 3,
+			"api": "./py/黄豆擦边.py",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+		{
+			"key": "🌶黄果",
+			"name": "🌶黄果",
+			"type": 3,
+			"api": "./py/黄果.py",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+		{
+			"key": "🌶多站合集",
+			"name": "🌶多站合集",
+			"type": 3,
+			"api": "./py/多站合集.py",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+		{
 			"key": "🌶聚果鉴",
 			"name": "🌶🪜聚果鉴",
 			"type": 3,
